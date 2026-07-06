@@ -1,0 +1,8 @@
+site(https://google.com)
+timer(2)
+find(textarea#APjFqb.gLFyf)
+write(Galáxia Andrômeda)
+timer(2)
+find(input.gNO89b 0)
+click()
+timer(5)
